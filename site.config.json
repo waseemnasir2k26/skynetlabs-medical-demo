@@ -1,0 +1,278 @@
+{
+  "brand": {
+    "name": "SkynetLabs Concierge Medicine Demo",
+    "tagline": "Medicine, returned to its private form"
+  },
+  "niche": "medical",
+  "niche_label": "Concierge Medicine",
+  "location": {
+    "city": "Beverly Hills",
+    "region": "CA",
+    "country": "US"
+  },
+  "owner": {
+    "name": "Waseem Nasir",
+    "agency": "SkynetLabs",
+    "fiverr_url": "https://www.fiverr.com/agencies/skynetjoellc",
+    "hub_url": "https://skynetjoe.com",
+    "contact_email": "waseembali2k26@gmail.com",
+    "contact_phone": "+1-310-555-0119"
+  },
+  "palette": {
+    "bg": "#EFE9DD",
+    "surface": "#E2D9C7",
+    "ink": "#1A1A18",
+    "accent": "#3E4A38",
+    "detail": "#9B7E55"
+  },
+  "fonts": {
+    "display": "Cormorant Garamond",
+    "body": "Inter",
+    "mono": null
+  },
+  "dark_mode": false,
+  "hero": {
+    "kind": "photo",
+    "h1": "Medicine, *returned* to its private form.",
+    "sub": "By invitation. Twelve members per physician. 24/7 direct line.",
+    "photo_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1920&auto=format&fit=crop&q=80",
+    "photo_credit": "Photo by Annie Spratt on Unsplash",
+    "overlay": "rgba(28,24,18,0.45)",
+    "focal_point": "lower-left"
+  },
+  "hero_3d": null,
+  "copy": {
+    "primary_cta": "Request membership →",
+    "primary_cta_href": "#contact",
+    "secondary_cta": "Speak with a physician — by invitation",
+    "secondary_cta_href": "tel:+13105550119",
+    "sticky_mobile_bar": "By invitation — (310) 555-0119"
+  },
+  "trust_strip": [
+    "Board-Certified Internal Medicine",
+    "Stanford / Johns Hopkins Fellowship",
+    "Twelve-Member Panel Cap",
+    "HIPAA-Secure Digital Chart",
+    "Cedars-Sinai · UCLA Coordination"
+  ],
+  "service_area": {
+    "primary_city": "Beverly Hills, CA",
+    "service_area_cities": [
+      "Bel Air, CA",
+      "Holmby Hills, CA",
+      "Brentwood, CA",
+      "Pacific Palisades, CA",
+      "Santa Monica, CA",
+      "Westwood, CA",
+      "Century City, CA",
+      "West Hollywood, CA",
+      "Hollywood Hills, CA",
+      "Beverly Glen, CA",
+      "Los Feliz, CA",
+      "Hancock Park, CA",
+      "Larchmont, CA",
+      "Hidden Hills, CA",
+      "Calabasas, CA",
+      "Malibu, CA",
+      "Manhattan Beach, CA",
+      "Hermosa Beach, CA",
+      "Marina del Rey, CA",
+      "Venice, CA",
+      "Culver City, CA",
+      "Encino, CA",
+      "Sherman Oaks, CA",
+      "Studio City, CA",
+      "Toluca Lake, CA",
+      "Pasadena, CA",
+      "San Marino, CA",
+      "La Cañada Flintridge, CA",
+      "Newport Beach, CA",
+      "Laguna Beach, CA"
+    ]
+  },
+  "services": [
+    {
+      "slug": "executive-physical",
+      "title": "Annual Executive Physical",
+      "blurb": "Half-day comprehensive evaluation including advanced cardiac imaging, full-body MRI when indicated, advanced labs (apoB, Lp(a), hsCRP, fasting insulin, comprehensive thyroid panel), and a one-hour physician review of every result. Findings are interpreted as a system, not as twelve disconnected lab values."
+    },
+    {
+      "slug": "direct-line",
+      "title": "24/7 Direct-Line Access",
+      "blurb": "Direct cell access to your physician — not a call center, not an answering service. After-hours questions are answered within 30 minutes during business hours and within 2 hours at any time. Members rarely use this access because they know they can. That alone is the product."
+    },
+    {
+      "slug": "longevity",
+      "title": "Longevity + Hormonal Optimization",
+      "blurb": "Evidence-based longevity protocols including bioidentical hormone replacement, peptide therapy where indicated, and quarterly biomarker tracking. We are not a wellness clinic — we are an internal medicine practice with longevity training. The distinction matters when something goes wrong."
+    },
+    {
+      "slug": "house-call",
+      "title": "House-Call + Hotel-Suite Visits",
+      "blurb": "In-residence and in-suite consultations across the Westside, including coordinated nursing care, IV therapy, and post-procedural recovery. We carry mobile imaging, point-of-care labs, and pharmacy access for any acute need that does not require a hospital."
+    },
+    {
+      "slug": "specialist-coordination",
+      "title": "Specialist Concierge Coordination",
+      "blurb": "Direct relationships with the leading subspecialists at Cedars-Sinai, UCLA, and Stanford. When a referral is required, we secure same-week appointments, share complete records in advance, and remain on the case as your continuity-of-care advocate."
+    },
+    {
+      "slug": "travel-continuity",
+      "title": "Travel Medical Continuity",
+      "blurb": "Pre-travel consultations, vaccinations, and prescription planning. While abroad, members reach the same physician via secure messaging and video. Acute care abroad is coordinated with vetted English-speaking specialists in 40+ international cities."
+    }
+  ],
+  "process": [
+    {
+      "n": 1,
+      "title": "Private inquiry",
+      "blurb": "Confidential conversation with the practice director to discuss fit, timeline, and panel availability. Member references provided when reciprocally appropriate."
+    },
+    {
+      "n": 2,
+      "title": "Membership decision",
+      "blurb": "Mutual evaluation. We accept members based on alignment with the practice model — not first-come-first-served."
+    },
+    {
+      "n": 3,
+      "title": "Onboarding physical",
+      "blurb": "Half-day comprehensive evaluation, complete medical-history review, and establishment of baseline biomarkers."
+    },
+    {
+      "n": 4,
+      "title": "Continuous care",
+      "blurb": "Quarterly check-ins, immediate access for acute issues, annual longevity reassessment. The relationship deepens over years."
+    }
+  ],
+  "case_study": {
+    "title": "International Member — Geneva to Beverly Hills, Quarterly",
+    "photo_url": "https://images.unsplash.com/photo-1486718448742-163732cd1544?w=1920&auto=format&fit=crop&q=80",
+    "quote": "I fly from Geneva four times a year for the half-day physical and the longevity protocol updates. Between visits the practice coordinates with my Swiss physicians, manages my prescriptions across three countries, and is reachable on a single number. There is nothing comparable in Europe.",
+    "stats": [
+      {
+        "value": "12",
+        "label": "Members per physician"
+      },
+      {
+        "value": "30 min",
+        "label": "Avg response time"
+      },
+      {
+        "value": "Y9",
+        "label": "Member tenure"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "I have not waited in a waiting room in three years. Dr. Harrington answers the phone himself. The annual physical is the most thorough medical experience I have ever had — and the rest of the year is the absence of friction.",
+      "name": "Mr. K.",
+      "role": "Studio executive",
+      "city": "Beverly Hills, CA"
+    },
+    {
+      "quote": "We have four children under twelve. Pediatric continuity, school-related illness, the occasional 2 a.m. fever — all handled by the same physician who knows the family. Worth every dollar of the membership.",
+      "name": "The L. family",
+      "role": "Family of four",
+      "city": "Brentwood, CA"
+    },
+    {
+      "quote": "I travel 200 days a year and the practice has managed acute issues for me in Tokyo, Singapore, Dubai, and London — without me ever finding a local doctor. Single point of medical contact globally is genuinely invaluable.",
+      "name": "Madame V.",
+      "role": "International member",
+      "city": "Geneva, CH"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the annual membership fee?",
+      "a": "Membership investment is discussed during the private inquiry conversation. The practice operates on a small panel size — twelve members per physician — and pricing reflects that constraint. We do not publish pricing publicly because the conversation is part of the fit assessment."
+    },
+    {
+      "q": "How many members does each physician carry?",
+      "a": "Twelve. This is a hard cap — not a marketing number. The traditional internal medicine panel is 2,500 to 3,500 patients per physician. The math of access fundamentally changes at twelve."
+    },
+    {
+      "q": "Do you bill insurance?",
+      "a": "We do not bill insurance for membership services. Members maintain their existing health insurance for hospital, specialist, prescription, and emergency coverage — which the practice helps coordinate. Membership covers the primary-care relationship; insurance covers the rest of the system."
+    },
+    {
+      "q": "Can you coordinate care at Cedars-Sinai or UCLA?",
+      "a": "Yes. Direct relationships with leading subspecialists at both institutions allow same-week appointments, complete record-sharing, and continuity-of-care advocacy throughout any specialty workup or admission. We remain on every case."
+    },
+    {
+      "q": "Do you make house calls?",
+      "a": "Routinely. Members on the Westside receive house-call visits when clinically appropriate or simply more convenient. We carry mobile imaging, point-of-care lab equipment, and pharmacy access. The home visit is not a luxury — it is often medically optimal for elderly or post-procedural patients."
+    },
+    {
+      "q": "What is the response time after-hours?",
+      "a": "Within 30 minutes during business hours, within 2 hours at any time of day or night. Direct cell access goes to the physician — not a call center. Most after-hours messages do not require a callback because the messaging itself answers the question."
+    },
+    {
+      "q": "Can my family share a single membership?",
+      "a": "Family memberships cover the principal member, spouse, and dependent children under one comprehensive panel. We treat the family as a clinical unit — pediatric to geriatric within the same practice, on the same chart, with the same coordinating physician."
+    },
+    {
+      "q": "Do you offer medical care during international travel?",
+      "a": "Yes. Pre-travel consultations and vaccination planning are included. While abroad, members reach the practice via secure messaging and video for any concern. Acute care abroad is coordinated with vetted English-speaking specialists in 40+ international cities, and prescription continuity is maintained across borders."
+    }
+  ],
+  "lead_magnet": {
+    "title": "The Concierge Medicine Membership Decision Framework",
+    "subtitle": "How to evaluate a practice. Twelve criteria to ask before joining. 8 pages.",
+    "cta": "Request the framework →"
+  },
+  "photos": {
+    "hero": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1920&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1486718448742-163732cd1544?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542884748-2b87b36c6b90?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1559059699-085698eba48c?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=1280&auto=format&fit=crop&q=80"
+    ]
+  },
+  "competitors": [
+    "https://bhconciergehealth.com",
+    "https://www.md2.com/locations/beverly-hills-ca",
+    "https://www.bespokemedicinebh.com",
+    "https://luxuryconciergemd.com",
+    "https://sydenhamclinic.com/sydenham-clinic-beverly-hills"
+  ],
+  "anti_patterns": [
+    "Stock stethoscope/lab-coat hero photo",
+    "Book online now buttons",
+    "Pricing tiers displayed publicly"
+  ],
+  "modules": {
+    "booking_calendar": false,
+    "service_area_map": true,
+    "photo_gallery": true,
+    "faq": true,
+    "lead_magnet": true
+  },
+  "contact": {
+    "form_endpoint": "https://api.web3forms.com/submit",
+    "calendly_url": "https://calendly.com/skynetlabs-demo/15min"
+  },
+  "seo": {
+    "title": "Concierge Medicine Beverly Hills | By Invitation | SkynetLabs",
+    "description": "Concierge internal medicine in Beverly Hills. Twelve members per physician. 24/7 direct line. By invitation only.",
+    "keywords": [
+      "concierge medicine beverly hills",
+      "private physician beverly hills",
+      "executive physical los angeles",
+      "24/7 doctor beverly hills"
+    ],
+    "noindex": true
+  },
+  "demo_disclosure": {
+    "enabled": true,
+    "fiverr_cta_url": "https://www.fiverr.com/agencies/skynetjoellc?utm_source=demo&utm_campaign=medical",
+    "contact_cta_url": "https://skynetjoe.com/contact?utm_source=demo&utm_campaign=medical",
+    "portfolio_url": "https://skynetjoe.com/portfolio"
+  }
+}
