@@ -24,7 +24,7 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-2 font-heading text-lg font-bold">
           <span
             className="inline-block h-2.5 w-2.5 rounded-full"
-            style={{ background: siteConfig.theme?.primary ?? "var(--accent2, #7A2E2A)" }}
+            style={{ background: siteConfig.theme?.primary ?? "var(--accent2, #0B5394)" }}
             aria-hidden
           />
           {siteConfig.brand.name}
@@ -52,7 +52,7 @@ export function SiteHeader() {
           </a>
           <motion.div style={{ opacity: showStickyCta }}>
             <Button asChild={false} size="sm">
-              <a href="#quote">Get Free Quote →</a>
+              <a href="#appointment">Request appointment</a>
             </Button>
           </motion.div>
         </div>
@@ -92,8 +92,8 @@ export function SiteHeader() {
             {siteConfig.owner.contact_phone}
           </a>
           <Button asChild={false} size="md" className="mt-2">
-            <a href="#quote" onClick={() => setOpen(false)}>
-              Get Free Quote →
+            <a href="#appointment" onClick={() => setOpen(false)}>
+              Request appointment
             </a>
           </Button>
         </nav>

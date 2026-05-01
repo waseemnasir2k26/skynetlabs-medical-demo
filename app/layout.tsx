@@ -22,7 +22,8 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SkynetBadge } from "@/components/demo/SkynetBadge";
 import { StickyTelBar } from "@/components/funnel/StickyTelBar";
-import { ExitIntentModal } from "@/components/funnel/ExitIntentModal";
+// Medical bespoke (2026-05-01): exit-intent disabled — violates "no marketing exclamation
+// point" anti-pattern. Lead magnet stays accessible inline elsewhere.
 import { siteConfig } from "@/lib/config";
 import { hexToHsl } from "@/lib/theme";
 import { buildLocalBusinessJsonLd, buildMetadata } from "@/lib/seo";
@@ -229,7 +230,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SiteFooter />
           <SkynetBadge />
           <StickyTelBar />
-          <ExitIntentModal />
         </ThemeProvider>
       </body>
     </html>

@@ -47,10 +47,10 @@ export function StickyTelBar() {
         style={{ borderColor: "rgba(0,0,0,0.1)", color: "var(--ink, #111)" }}
       >
         <Phone className="h-4 w-4" />
-        Call Now
+        Call
       </a>
       <a
-        href="#quote"
+        href="#appointment"
         className="flex h-14 items-center justify-center gap-1.5 text-sm font-semibold"
         style={{ background: "var(--accent2, var(--accent))", color: "#fff" }}
       >

@@ -1,10 +1,10 @@
 {
   "brand": {
-    "name": "SkynetLabs Concierge Medicine Demo",
-    "tagline": "Medicine, returned to its private form"
+    "name": "SkynetLabs Internal Medicine Demo",
+    "tagline": "Internal medicine, practiced at human scale"
   },
   "niche": "medical",
-  "niche_label": "Concierge Medicine",
+  "niche_label": "Internal Medicine",
   "location": {
     "city": "Beverly Hills",
     "region": "CA",
@@ -19,41 +19,38 @@
     "contact_phone": "+1-310-555-0119"
   },
   "palette": {
-    "bg": "#EFE9DD",
-    "surface": "#E2D9C7",
-    "ink": "#1A1A18",
-    "accent": "#3E4A38",
-    "detail": "#9B7E55"
+    "bg": "#FAFBFC",
+    "surface": "#FFFFFF",
+    "ink": "#0F2238",
+    "accent": "#0B5394",
+    "detail": "#56C2D6"
   },
   "fonts": {
-    "display": "Cormorant Garamond",
+    "display": "Inter",
     "body": "Inter",
-    "mono": null
+    "mono": "JetBrains Mono"
   },
   "dark_mode": false,
   "hero": {
     "kind": "photo",
-    "h1": "Medicine, *returned* to its private form.",
-    "sub": "By invitation. Twelve members per physician. 24/7 direct line.",
-    "photo_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1920&auto=format&fit=crop&q=80",
-    "photo_credit": "Photo by Annie Spratt on Unsplash",
-    "overlay": "rgba(28,24,18,0.45)",
-    "focal_point": "lower-left"
+    "h1": "Internal medicine, *practiced at human scale*.",
+    "sub": "Board-certified internists. Twelve members per physician. Direct access, same day.",
+    "src": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=1600&auto=format&fit=crop&q=80",
+    "poster": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=1600&auto=format&fit=crop&q=80"
   },
   "hero_3d": null,
   "copy": {
-    "primary_cta": "Request membership →",
-    "primary_cta_href": "#contact",
-    "secondary_cta": "Speak with a physician — by invitation",
-    "secondary_cta_href": "tel:+13105550119",
-    "sticky_mobile_bar": "By invitation — (310) 555-0119"
+    "h1": "Internal medicine, practiced at human scale.",
+    "sub": "Board-certified internists. Twelve members per physician. Direct access, same day.",
+    "primary_cta": "Request an appointment",
+    "sticky_mobile_bar": "Request appointment"
   },
   "trust_strip": [
-    "Board-Certified Internal Medicine",
-    "Stanford / Johns Hopkins Fellowship",
-    "Twelve-Member Panel Cap",
-    "HIPAA-Secure Digital Chart",
-    "Cedars-Sinai · UCLA Coordination"
+    "Board Certified Internal Medicine",
+    "Stanford Medicine, Fellowship-Trained",
+    "Cedars-Sinai Hospital Affiliation",
+    "HIPAA Compliant",
+    "ACGME Accredited Residency"
   ],
   "service_area": {
     "primary_city": "Beverly Hills, CA",
@@ -90,11 +87,43 @@
       "Laguna Beach, CA"
     ]
   },
+  "services_v2": [
+    {
+      "slug": "annual-physical",
+      "title": "Annual Comprehensive Physical",
+      "blurb": "A half-day evaluation covering cardiovascular, metabolic, and longevity biomarkers. Advanced labs (apoB, Lp(a), hsCRP, fasting insulin, comprehensive thyroid panel) reviewed by your physician in a one-hour discussion."
+    },
+    {
+      "slug": "direct-access",
+      "title": "Direct Physician Access",
+      "blurb": "Same-day responses during business hours and within two hours after-hours. Direct cell access to your physician — no call center, no triage layer between you and the person who knows your chart."
+    },
+    {
+      "slug": "longevity-care",
+      "title": "Longevity and Preventive Care",
+      "blurb": "Evidence-based longevity protocols, including hormonal evaluation, peptide therapy where indicated, and quarterly biomarker tracking. Internal medicine first; longevity medicine inside that framework."
+    },
+    {
+      "slug": "house-calls",
+      "title": "House Calls and Suite Visits",
+      "blurb": "In-residence consultations across the Westside, with mobile imaging, point-of-care labs, and pharmacy access. Convenience matched to clinical need — particularly for elderly or post-procedural patients."
+    },
+    {
+      "slug": "specialist-coordination",
+      "title": "Specialist Coordination",
+      "blurb": "Direct relationships with subspecialists at Cedars-Sinai, UCLA, and Stanford. Same-week referrals, complete record-sharing, and continuity-of-care advocacy throughout any specialty workup."
+    },
+    {
+      "slug": "travel-medicine",
+      "title": "Travel and Continuity of Care",
+      "blurb": "Pre-travel consultations, vaccinations, and prescription planning. Members reach the practice via secure messaging and video while abroad. Acute care coordinated with vetted specialists in 40+ international cities."
+    }
+  ],
   "services": [
     {
-      "slug": "executive-physical",
-      "title": "Annual Executive Physical",
-      "blurb": "Half-day comprehensive evaluation including advanced cardiac imaging, full-body MRI when indicated, advanced labs (apoB, Lp(a), hsCRP, fasting insulin, comprehensive thyroid panel), and a one-hour physician review of every result. Findings are interpreted as a system, not as twelve disconnected lab values."
+      "slug": "annual-physical",
+      "title": "Annual Comprehensive Physical",
+      "blurb": "A half-day evaluation covering cardiovascular, metabolic, and longevity biomarkers. Advanced labs (apoB, Lp(a), hsCRP, fasting insulin, comprehensive thyroid panel) reviewed by your physician in a one-hour discussion."
     },
     {
       "slug": "direct-line",
@@ -125,114 +154,132 @@
   "process": [
     {
       "n": 1,
-      "title": "Private inquiry",
-      "blurb": "Confidential conversation with the practice director to discuss fit, timeline, and panel availability. Member references provided when reciprocally appropriate."
+      "title": "Request your appointment",
+      "blurb": "Choose a time slot online or by phone. New-patient intake forms are sent to you securely in advance."
     },
     {
       "n": 2,
-      "title": "Membership decision",
-      "blurb": "Mutual evaluation. We accept members based on alignment with the practice model — not first-come-first-served."
+      "title": "Pre-visit review",
+      "blurb": "Your physician reviews your records, prior labs, and intake responses before you arrive. No history-taking from scratch."
     },
     {
       "n": 3,
-      "title": "Onboarding physical",
-      "blurb": "Half-day comprehensive evaluation, complete medical-history review, and establishment of baseline biomarkers."
+      "title": "Visit and evaluation",
+      "blurb": "A 60-minute consultation including examination, labs as indicated, and a written plan reviewed with you in person."
     },
     {
       "n": 4,
-      "title": "Continuous care",
-      "blurb": "Quarterly check-ins, immediate access for acute issues, annual longevity reassessment. The relationship deepens over years."
+      "title": "Follow-up and continuity",
+      "blurb": "Results delivered within 72 hours through your patient portal. Direct-line access for any question, large or small."
     }
   ],
   "case_study": {
-    "title": "International Member — Geneva to Beverly Hills, Quarterly",
-    "photo_url": "https://images.unsplash.com/photo-1486718448742-163732cd1544?w=1920&auto=format&fit=crop&q=80",
-    "quote": "I fly from Geneva four times a year for the half-day physical and the longevity protocol updates. Between visits the practice coordinates with my Swiss physicians, manages my prescriptions across three countries, and is reachable on a single number. There is nothing comparable in Europe.",
+    "title": "Patient outcome — early cardiovascular intervention",
+    "photo_url": "https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=1600&auto=format&fit=crop&q=80",
+    "quote": "A 52-year-old patient with a normal standard lipid panel was found, on advanced testing, to carry a substantially elevated Lp(a). Coronary calcium imaging confirmed early disease. Lifestyle and pharmacologic intervention began that quarter. At eighteen months, biomarkers had normalized and imaging showed plaque stabilization.",
     "stats": [
       {
         "value": "12",
-        "label": "Members per physician"
+        "label": "Patients per physician"
       },
       {
-        "value": "30 min",
-        "label": "Avg response time"
+        "value": "60 min",
+        "label": "Average visit length"
       },
       {
-        "value": "Y9",
-        "label": "Member tenure"
+        "value": "72 hr",
+        "label": "Results turnaround"
       }
     ]
   },
-  "testimonials": [
+  "testimonials_v2": [
     {
-      "quote": "I have not waited in a waiting room in three years. Dr. Harrington answers the phone himself. The annual physical is the most thorough medical experience I have ever had — and the rest of the year is the absence of friction.",
-      "name": "Mr. K.",
-      "role": "Studio executive",
+      "quote": "My visits run for an hour. The physician has read my chart before I sit down. Lab results come back the next day with a written interpretation, not a portal notification.",
+      "name": "Catherine",
+      "role": "Hypertension management",
       "city": "Beverly Hills, CA"
     },
     {
-      "quote": "We have four children under twelve. Pediatric continuity, school-related illness, the occasional 2 a.m. fever — all handled by the same physician who knows the family. Worth every dollar of the membership.",
-      "name": "The L. family",
-      "role": "Family of four",
+      "quote": "When my daughter spiked a fever at midnight, I texted the physician directly. He called within ten minutes, walked us through it, and saw her at 7:30 the next morning.",
+      "name": "Daniel",
+      "role": "Family medicine, parent of two",
       "city": "Brentwood, CA"
     },
     {
-      "quote": "I travel 200 days a year and the practice has managed acute issues for me in Tokyo, Singapore, Dubai, and London — without me ever finding a local doctor. Single point of medical contact globally is genuinely invaluable.",
-      "name": "Madame V.",
-      "role": "International member",
-      "city": "Geneva, CH"
+      "quote": "After the comprehensive panel found an elevated Lp(a), my physician put together a written treatment plan and explained every line of it. I have never had a clinician spend that kind of time on my chart.",
+      "name": "Margaret",
+      "role": "Cardiovascular prevention",
+      "city": "Pacific Palisades, CA"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "My visits run for an hour. The physician has read my chart before I sit down. Lab results come back the next day with a written interpretation, not a portal notification.",
+      "name": "Catherine",
+      "role": "Hypertension management",
+      "city": "Beverly Hills, CA"
+    },
+    {
+      "quote": "When my daughter spiked a fever at midnight, I texted the physician directly. He called within ten minutes, walked us through it, and saw her at 7:30 the next morning.",
+      "name": "Daniel",
+      "role": "Family medicine, parent of two",
+      "city": "Brentwood, CA"
+    },
+    {
+      "quote": "After the comprehensive panel found an elevated Lp(a), my physician put together a written treatment plan and explained every line of it. I have never had a clinician spend that kind of time on my chart.",
+      "name": "Margaret",
+      "role": "Cardiovascular prevention",
+      "city": "Pacific Palisades, CA"
     }
   ],
   "faqs": [
     {
-      "q": "What is the annual membership fee?",
-      "a": "Membership investment is discussed during the private inquiry conversation. The practice operates on a small panel size — twelve members per physician — and pricing reflects that constraint. We do not publish pricing publicly because the conversation is part of the fit assessment."
+      "q": "Are you accepting new patients?",
+      "a": "Yes. The practice maintains a small panel of twelve patients per physician, so availability is limited. We schedule a brief introductory conversation before confirming a new-patient visit."
     },
     {
-      "q": "How many members does each physician carry?",
-      "a": "Twelve. This is a hard cap — not a marketing number. The traditional internal medicine panel is 2,500 to 3,500 patients per physician. The math of access fundamentally changes at twelve."
+      "q": "Do you accept insurance?",
+      "a": "We do not bill insurance for the primary-care relationship. Patients retain their existing coverage for hospital admissions, specialist care, prescriptions, and emergencies — which the practice helps coordinate."
     },
     {
-      "q": "Do you bill insurance?",
-      "a": "We do not bill insurance for membership services. Members maintain their existing health insurance for hospital, specialist, prescription, and emergency coverage — which the practice helps coordinate. Membership covers the primary-care relationship; insurance covers the rest of the system."
+      "q": "What hospital systems do you work with?",
+      "a": "The practice maintains direct relationships with subspecialists at Cedars-Sinai, UCLA Health, and Stanford Medicine. Referrals are placed within the same week and full records are shared in advance."
     },
     {
-      "q": "Can you coordinate care at Cedars-Sinai or UCLA?",
-      "a": "Yes. Direct relationships with leading subspecialists at both institutions allow same-week appointments, complete record-sharing, and continuity-of-care advocacy throughout any specialty workup or admission. We remain on every case."
+      "q": "How long are appointments?",
+      "a": "Routine visits run 60 minutes. Annual comprehensive physicals run a half-day. There is no triple-booking and no intra-day overflow."
+    },
+    {
+      "q": "How quickly are messages returned?",
+      "a": "Within 30 minutes during business hours and within two hours after-hours. Messages reach the physician directly, not a triage queue."
     },
     {
       "q": "Do you make house calls?",
-      "a": "Routinely. Members on the Westside receive house-call visits when clinically appropriate or simply more convenient. We carry mobile imaging, point-of-care lab equipment, and pharmacy access. The home visit is not a luxury — it is often medically optimal for elderly or post-procedural patients."
+      "a": "Yes, when clinically appropriate. The practice carries mobile imaging, point-of-care lab equipment, and pharmacy access for in-residence visits across the Westside."
     },
     {
-      "q": "What is the response time after-hours?",
-      "a": "Within 30 minutes during business hours, within 2 hours at any time of day or night. Direct cell access goes to the physician — not a call center. Most after-hours messages do not require a callback because the messaging itself answers the question."
+      "q": "Is family care included?",
+      "a": "Yes. Family memberships cover spouse and dependent children under a single coordinated chart, with continuity from pediatric through adult care."
     },
     {
-      "q": "Can my family share a single membership?",
-      "a": "Family memberships cover the principal member, spouse, and dependent children under one comprehensive panel. We treat the family as a clinical unit — pediatric to geriatric within the same practice, on the same chart, with the same coordinating physician."
-    },
-    {
-      "q": "Do you offer medical care during international travel?",
-      "a": "Yes. Pre-travel consultations and vaccination planning are included. While abroad, members reach the practice via secure messaging and video for any concern. Acute care abroad is coordinated with vetted English-speaking specialists in 40+ international cities, and prescription continuity is maintained across borders."
+      "q": "What are your hours?",
+      "a": "Clinic hours are Monday through Friday, 8:00 a.m. to 6:00 p.m. After-hours direct-line access is available seven days a week."
     }
   ],
   "lead_magnet": {
-    "title": "The Concierge Medicine Membership Decision Framework",
-    "subtitle": "How to evaluate a practice. Twelve criteria to ask before joining. 8 pages.",
-    "cta": "Request the framework →"
+    "title": "Choosing an Internal Medicine Practice",
+    "subtitle": "A short guide. Twelve questions to ask any practice before establishing care.",
+    "cta": "Request the guide"
   },
   "photos": {
-    "hero": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1920&auto=format&fit=crop&q=80",
+    "hero": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1600&auto=format&fit=crop&q=80",
     "gallery": [
-      "https://images.unsplash.com/photo-1486718448742-163732cd1544?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1542884748-2b87b36c6b90?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1559059699-085698eba48c?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1280&auto=format&fit=crop&q=80",
-      "https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=1280&auto=format&fit=crop&q=80"
+      "https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1581595219315-a187dd40c322?w=1280&auto=format&fit=crop&q=80"
     ]
   },
   "competitors": [
@@ -259,13 +306,13 @@
     "calendly_url": "https://calendly.com/skynetlabs-demo/15min"
   },
   "seo": {
-    "title": "Concierge Medicine Beverly Hills | By Invitation | SkynetLabs",
-    "description": "Concierge internal medicine in Beverly Hills. Twelve members per physician. 24/7 direct line. By invitation only.",
+    "title": "Internal Medicine Beverly Hills | SkynetLabs Demo",
+    "description": "Board-certified internal medicine in Beverly Hills. Twelve patients per physician. Same-day access. Cedars-Sinai, UCLA, and Stanford coordination.",
     "keywords": [
-      "concierge medicine beverly hills",
-      "private physician beverly hills",
-      "executive physical los angeles",
-      "24/7 doctor beverly hills"
+      "internal medicine beverly hills",
+      "board certified internist los angeles",
+      "annual physical beverly hills",
+      "same day appointment internist"
     ],
     "noindex": true
   },

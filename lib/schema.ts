@@ -131,6 +131,7 @@ export const TestimonialV2Schema = z.object({
 export const FAQItemSchema = z.object({ q: z.string().min(1), a: z.string().min(1) });
 
 export const CaseStudySchema = z.object({
+  title: z.string().optional(),
   photo_url: z.string(),
   quote: z.string().min(1),
   stats: z.array(z.object({ value: z.string(), label: z.string() })).length(3),

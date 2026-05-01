@@ -35,11 +35,11 @@ export function SkynetBadge() {
           exit={{ opacity: 0, y: 20, scale: 0.9 }}
           transition={{ duration: 0.4, ease: "easeOut" }}
           className="group fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full border border-border bg-background/80 px-3.5 py-2 text-xs font-medium shadow-lg backdrop-blur-md transition-all hover:bg-background hover:shadow-xl max-md:bottom-20 max-md:right-4 max-md:scale-90"
-          style={{ boxShadow: `0 10px 30px -10px ${siteConfig.theme?.primary ?? "#7A2E2A"}40` }}
+          style={{ boxShadow: `0 10px 30px -10px ${siteConfig.theme?.primary ?? siteConfig.palette?.accent ?? "#0B5394"}40` }}
         >
           <Sparkles
             className="h-3.5 w-3.5"
-            style={{ color: siteConfig.theme?.primary ?? "var(--accent2, #7A2E2A)" }}
+            style={{ color: siteConfig.theme?.primary ?? "var(--accent2, #0B5394)" }}
             aria-hidden
           />
           <span className="font-heading">Built by SkynetLabs</span>

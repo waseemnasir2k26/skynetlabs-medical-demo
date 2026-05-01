@@ -50,6 +50,16 @@ const config: Config = {
         ink: "var(--ink)",
         accent2: "var(--accent2)",
         detail: "var(--detail)",
+        // medical bespoke (2026-05-01) — semantic clinical tokens
+        clinical: {
+          bg: "#FAFBFC",
+          surface: "#FFFFFF",
+          primary: "#0B5394",
+          accent: "#56C2D6",
+          ink: "#0F2238",
+          muted: "#5A6B7E",
+          subtle: "#E8EDF2",
+        },
       },
       fontFamily: {
         heading: ["var(--font-heading)", "ui-sans-serif", "system-ui", "sans-serif"],

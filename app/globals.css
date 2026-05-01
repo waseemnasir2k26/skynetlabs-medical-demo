@@ -4,44 +4,58 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 220 26% 14%;
-    --card: 0 0% 100%;
-    --card-foreground: 220 26% 14%;
-    --primary: 217 91% 36%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 220 14% 96%;
-    --secondary-foreground: 220 26% 14%;
-    --muted: 220 14% 96%;
-    --muted-foreground: 220 9% 46%;
-    --accent: 24 95% 53%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
+    /* Medical bespoke palette (2026-05-01)
+       bg: #FAFBFC | surface: #FFFFFF | primary: #0B5394
+       accent: #56C2D6 | text: #0F2238 | muted: #5A6B7E | subtle: #E8EDF2 */
+    --background: 210 20% 98%;          /* #FAFBFC */
+    --foreground: 213 60% 14%;          /* #0F2238 */
+    --card: 0 0% 100%;                  /* #FFFFFF */
+    --card-foreground: 213 60% 14%;
+    --primary: 211 86% 31%;             /* #0B5394 clinical blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 20% 93%;           /* #E8EDF2 subtle blue-grey */
+    --secondary-foreground: 213 60% 14%;
+    --muted: 210 20% 93%;
+    --muted-foreground: 213 16% 42%;    /* #5A6B7E neutral steel */
+    --accent: 190 60% 59%;              /* #56C2D6 soft cyan */
+    --accent-foreground: 213 60% 14%;
+    --destructive: 0 0% 30%;            /* NO red — neutralised */
     --destructive-foreground: 0 0% 98%;
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 217 91% 36%;
-    --radius: 0.625rem;
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 211 86% 31%;
+    --radius: 0.5rem;
+
+    /* Medical-specific semantic vars (consumed by bespoke components) */
+    --clinical-bg: #FAFBFC;
+    --clinical-surface: #FFFFFF;
+    --clinical-primary: #0B5394;
+    --clinical-accent: #56C2D6;
+    --clinical-text: #0F2238;
+    --clinical-muted: #5A6B7E;
+    --clinical-subtle: #E8EDF2;
   }
 
+  /* Medical demo is light-only by spec. Dark-mode override kept neutral
+     so accidental .dark class doesn't break clinical palette. */
   .dark {
-    --background: 220 26% 9%;
-    --foreground: 0 0% 95%;
-    --card: 220 26% 12%;
-    --card-foreground: 0 0% 95%;
-    --primary: 217 91% 60%;
-    --primary-foreground: 220 26% 9%;
-    --secondary: 220 26% 16%;
-    --secondary-foreground: 0 0% 95%;
-    --muted: 220 26% 14%;
-    --muted-foreground: 220 9% 65%;
-    --accent: 24 95% 58%;
+    --background: 213 60% 9%;
+    --foreground: 0 0% 98%;
+    --card: 213 60% 12%;
+    --card-foreground: 0 0% 98%;
+    --primary: 190 60% 59%;
+    --primary-foreground: 213 60% 9%;
+    --secondary: 213 30% 16%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 213 30% 14%;
+    --muted-foreground: 210 20% 70%;
+    --accent: 211 86% 55%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 65%;
+    --destructive: 0 0% 35%;
     --destructive-foreground: 0 0% 98%;
-    --border: 220 26% 18%;
-    --input: 220 26% 18%;
-    --ring: 217 91% 60%;
+    --border: 213 30% 22%;
+    --input: 213 30% 22%;
+    --ring: 190 60% 59%;
   }
 }
 
